@@ -1,2 +1,34 @@
 .*.sw*
+
+# Vim swap files
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# .NET / C#
+bin/
+obj/
+*.user
+*.suo
+
+# JavaScript / TypeScript
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+
+# Java
+target/
 *.class
+
+# Go
+*.test
+coverage.out
